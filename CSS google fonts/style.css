@@ -1,0 +1,27 @@
+@font-face{
+
+    @font-face {
+    font-family: 'airstrike';
+    src: url('./Fonts/airstrike.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+}
+#container {
+    width: 600px;
+    border: 5px solid #bc0f0f;
+    margin: 50px auto;
+    text-align: center;
+    font-family: 'airstrike', sans-serif;
+}
+
+#container h1 {
+    font-family: 'airstrike', sans-serif;
+}
+
+#container p {
+    color: #bc0f0f;
+    font-size: 30px;
+    margin: 20px 0;
+    font-family: 'airstrike', sans-serif;
+}

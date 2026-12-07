@@ -1,0 +1,22 @@
+p{
+    border: 1px solid black;
+    width: 200px;
+    margin: 50px auto;
+    /* cursor: auto; */
+    /* cursor: All-scroll; */
+    /* cursor: cell; */
+    /*cursor: col-resize;*/
+   /* cursor: crosshair;*/
+   /*cursor: e-resize;*/
+   /*cursor: grab;*/
+   /*cursor: help;*/
+   /*cursor: not-allowed;*/
+   /*cursor: pointer;*/
+   /*cursor: progress;*/
+   /*cursor: wait;*/
+   /*cursor: zoom-in;*/
+   /*cursor: zoom-out;*/
+   /*cursor: move;*/
+   /*cursor: alias;*/
+   cursor: text;
+}

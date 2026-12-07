@@ -1,0 +1,24 @@
+a{
+    text-decoration: none;
+    background-color: chocolate; 
+    padding: 5px 20px;
+    border-radius: 5px;
+    transition: 1s;
+
+}
+
+
+
+a:link{
+  color: #36d8f4;
+}
+a:visited{
+  color: #1e191c;
+}
+a:hover{
+  color: #e0f470; background-color: rgb(35, 36, 36); 
+  transition: 1s;
+}
+a:active{
+  color: #ff5722;
+}

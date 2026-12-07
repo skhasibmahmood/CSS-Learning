@@ -1,0 +1,9 @@
+div{
+    border: 1px solid rgb(198, 0, 0);
+    width: 200px;
+    padding: 50px;
+    text-align: center;
+    margin: 50px auto;
+    background-color: #16b518;
+    box-shadow: 10px 10px 5px 5px  rgba(202, 251, 103, 0.5), -10px 10px 5px 5px rgba(216, 32, 32, 0.5) /*inset;*/
+}
